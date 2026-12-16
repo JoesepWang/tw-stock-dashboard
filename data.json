@@ -1,0 +1,953 @@
+{
+  "title": "台股監測儀表板",
+  "schedule": {
+    "enabled": true,
+    "time": "22:00",
+    "lastUpdated": "2026/12/15 22:00",
+    "dataUrl": "",
+    "sourceMode": "自動同步"
+  },
+  "indices": [
+    {
+      "id": "taiex",
+      "name": "加權指數",
+      "code": "TAIEX",
+      "value": 36102.06,
+      "change": -926.11,
+      "changePct": -2.5,
+      "subInfo": "成交金額 6,019.83 億元",
+      "badge": "高檔震盪",
+      "badgeType": "warn",
+      "sparkline": [
+        37028.17,
+        36560.97,
+        36240,
+        35980.87,
+        36102.06
+      ],
+      "sparkLabels": [
+        "12/14收",
+        "開盤",
+        "盤中",
+        "最低",
+        "12/15收"
+      ]
+    },
+    {
+      "id": "tpex",
+      "name": "櫃買指數",
+      "code": "TPEX",
+      "value": 280.77,
+      "change": -6.21,
+      "changePct": -2.16,
+      "subInfo": "成交 1,281 億・月線 296",
+      "badge": "失守月線",
+      "badgeType": "danger",
+      "sparkline": [
+        296,
+        294,
+        286.98,
+        280.77
+      ],
+      "sparkLabels": [
+        "月線",
+        "5MA",
+        "前收",
+        "12/15收"
+      ]
+    },
+    {
+      "id": "tx_night",
+      "name": "台指期夜盤",
+      "code": "TX 夜盤",
+      "value": 35788,
+      "change": -196,
+      "changePct": -0.54,
+      "subInfo": "日盤 35,967・逆價差 135.06",
+      "badge": "外資空單 9.3 萬口",
+      "badgeType": "danger",
+      "sparkline": [
+        36102,
+        35984,
+        35967,
+        35788
+      ],
+      "sparkLabels": [
+        "現貨",
+        "結算價",
+        "日盤",
+        "夜盤"
+      ]
+    }
+  ],
+  "marginHistory": {
+    "labels": [
+      "12/04",
+      "12/07",
+      "12/08",
+      "12/09",
+      "12/10",
+      "12/11",
+      "12/14",
+      "12/15"
+    ],
+    "values": [
+      169.67,
+      159.44,
+      160.64,
+      158.66,
+      161.28,
+      150.4,
+      149.52,
+      146.62
+    ]
+  },
+  "institutional": {
+    "twse": {
+      "label": "2026/12/15 上市集中市場盤後（單位：新台幣億元）",
+      "total": -298.43,
+      "foreign": -89.77,
+      "trust": -213.99,
+      "dealer": 5.33
+    },
+    "tpex": {
+      "label": "2026/12/15 上櫃 OTC 市場盤後（單位：新台幣億元）",
+      "total": 65,
+      "foreign": 57,
+      "trust": -11,
+      "dealer": 18
+    }
+  },
+  "stocks": [
+    {
+      "code": "2330",
+      "name": "台積電",
+      "category": "半導體",
+      "price": 2000,
+      "change": -50,
+      "changePct": -2.44,
+      "fundamental": {
+        "m1Label": "2027E 本益比",
+        "m1Val": "13.8x",
+        "m2Label": "股價淨值比",
+        "m2Val": "9.76x",
+        "m3Label": "季配息 / 殖利率",
+        "m3Val": "7.00元 / 0.91%"
+      },
+      "chip": {
+        "m1Label": "12/15 外資動向",
+        "m1Val": "-9,502 張",
+        "m2Label": "0050 權重",
+        "m2Val": "59.92%",
+        "m3Label": "00881 權重",
+        "m3Val": "46.00%"
+      },
+      "technical": {
+        "m1Label": "12/15 盤中低點",
+        "m1Val": "1,995 元",
+        "m2Label": "關鍵觀察點",
+        "m2Val": "2,000 整數關卡",
+        "m3Label": "相對大盤",
+        "m3Val": "同步 (-2.44%)"
+      },
+      "note": "盤中一度跌破 2,000 元關卡至 1,995 元，終場收回 2,000 元整數防線。",
+      "targetPrice": "1950"
+    },
+    {
+      "code": "2454",
+      "name": "聯發科",
+      "category": "半導體",
+      "price": 3355,
+      "change": -95,
+      "changePct": -2.75,
+      "fundamental": {
+        "m1Label": "2028E 本益比",
+        "m1Val": "12.0x",
+        "m2Label": "股價淨值比",
+        "m2Val": "15.82x",
+        "m3Label": "2026 現金股利",
+        "m3Val": "24.50元 (1.27%)"
+      },
+      "chip": {
+        "m1Label": "0050 權重",
+        "m1Val": "6.08% (#2)",
+        "m2Label": "00878 權重",
+        "m2Val": "3.59%",
+        "m3Label": "0056 權重",
+        "m3Val": "1.20%"
+      },
+      "technical": {
+        "m1Label": "當日跌幅",
+        "m1Val": "-2.75%",
+        "m2Label": "關鍵觀察點",
+        "m2Val": "3,300 區間支撐",
+        "m3Label": "族群狀態",
+        "m3Val": "半導體日跌 2.55%"
+      },
+      "note": "IC 設計龍頭，近 5 年平均現金殖利率 6.14%。",
+      "targetPrice": "3200"
+    },
+    {
+      "code": "2317",
+      "name": "鴻海",
+      "category": "AI / 電子權值",
+      "price": 230,
+      "change": -3,
+      "changePct": -1.29,
+      "fundamental": {
+        "m1Label": "2027E 本益比",
+        "m1Val": "8.2x",
+        "m2Label": "2028E 本益比",
+        "m2Val": "7.0x",
+        "m3Label": "核心題材",
+        "m3Val": "AI 伺服器機櫃"
+      },
+      "chip": {
+        "m1Label": "0050 權重",
+        "m1Val": "3.05% (#3)",
+        "m2Label": "0056 權重",
+        "m2Val": "2.17%",
+        "m3Label": "籌碼特性",
+        "m3Val": "權值抗跌指標"
+      },
+      "technical": {
+        "m1Label": "相對大盤",
+        "m1Val": "抗跌 (+1.21pp)",
+        "m2Label": "收盤位階",
+        "m2Val": "守穩 230 關卡",
+        "m3Label": "當日波動",
+        "m3Val": "-3.00 元"
+      },
+      "note": "12/15 大盤重挫 926 點下跌幅僅 1.29%，表現相對抗跌。",
+      "targetPrice": "220"
+    },
+    {
+      "code": "2308",
+      "name": "台達電",
+      "category": "AI / 電子權值",
+      "price": 919,
+      "change": -21,
+      "changePct": -2.23,
+      "fundamental": {
+        "m1Label": "產業定位",
+        "m1Val": "AI 電源與液冷",
+        "m2Label": "市值地位",
+        "m2Val": "臺灣50 前五大",
+        "m3Label": "市場屬性",
+        "m3Val": "大型電子權值"
+      },
+      "chip": {
+        "m1Label": "0050 權重",
+        "m1Val": "2.17% (#4)",
+        "m2Label": "00881 持股",
+        "m2Val": "核心前三大",
+        "m3Label": "機構動向",
+        "m3Val": "隨權值股調節"
+      },
+      "technical": {
+        "m1Label": "收盤價",
+        "m1Val": "919.00 元",
+        "m2Label": "關鍵觀察點",
+        "m2Val": "900 整數支撐",
+        "m3Label": "相對大盤",
+        "m3Val": "略抗跌 (-2.23%)"
+      },
+      "note": "追蹤 AI 資料中心電源架構升級與 900 元關卡支撐力道。",
+      "targetPrice": "900"
+    },
+    {
+      "code": "2303",
+      "name": "聯電",
+      "category": "半導體",
+      "price": 79.7,
+      "change": -2.8,
+      "changePct": -3.39,
+      "fundamental": {
+        "m1Label": "產業定位",
+        "m1Val": "成熟製程晶圓代工",
+        "m2Label": "ETF 屬性",
+        "m2Val": "高息+市值雙納入",
+        "m3Label": "零股人氣",
+        "m3Val": "盤中零股前20"
+      },
+      "chip": {
+        "m1Label": "00919 權重",
+        "m1Val": "9.18% (#4)",
+        "m2Label": "00878 權重",
+        "m2Val": "4.81% (#5)",
+        "m3Label": "0050 權重",
+        "m3Val": "1.18%"
+      },
+      "technical": {
+        "m1Label": "收盤價",
+        "m1Val": "79.70 元",
+        "m2Label": "關鍵觀察點",
+        "m2Val": "失守 80 關卡",
+        "m3Label": "當日跌幅",
+        "m3Val": "-3.39%"
+      },
+      "note": "高股息 ETF 共同核心持股，留意 80 元附近是否站回。",
+      "targetPrice": "76"
+    },
+    {
+      "code": "2881",
+      "name": "富邦金",
+      "category": "金融股",
+      "price": 117.5,
+      "change": -3,
+      "changePct": -2.49,
+      "fundamental": {
+        "m1Label": "產業定位",
+        "m1Val": "金控獲利龍頭",
+        "m2Label": "ETF 納入",
+        "m2Val": "0050 / 00919",
+        "m3Label": "市場屬性",
+        "m3Val": "壽險銀行雙引擎"
+      },
+      "chip": {
+        "m1Label": "00919 權重",
+        "m1Val": "12.06% (#3)",
+        "m2Label": "0050 權重",
+        "m2Val": "1.20%",
+        "m3Label": "族群表現",
+        "m3Val": "金融保險 -2.80%"
+      },
+      "technical": {
+        "m1Label": "收盤價",
+        "m1Val": "117.50 元",
+        "m2Label": "相對族群",
+        "m2Val": "略優於金融類股",
+        "m3Label": "當日跌點",
+        "m3Val": "-3.00 元"
+      },
+      "note": "金融保險類股 12/15 整體下跌 2.80%，富邦金收 117.50 元。",
+      "targetPrice": "112"
+    },
+    {
+      "code": "2882",
+      "name": "國泰金",
+      "category": "金融股",
+      "price": 90.6,
+      "change": -2.9,
+      "changePct": -3.1,
+      "fundamental": {
+        "m1Label": "產業定位",
+        "m1Val": "大型壽險金控",
+        "m2Label": "ETF 納入",
+        "m2Val": "00919 第一大持股",
+        "m3Label": "市場屬性",
+        "m3Val": "高息金融權值"
+      },
+      "chip": {
+        "m1Label": "00919 權重",
+        "m1Val": "15.07% (#1)",
+        "m2Label": "族群表現",
+        "m2Val": "金融保險 -2.80%",
+        "m3Label": "法人關注",
+        "m3Val": "壽險避險成本"
+      },
+      "technical": {
+        "m1Label": "收盤價",
+        "m1Val": "90.60 元",
+        "m2Label": "關鍵觀察點",
+        "m2Val": "90.0 整數支撐",
+        "m3Label": "當日跌幅",
+        "m3Val": "-3.10%"
+      },
+      "note": "緊貼 90 元整數關卡，觀察 00919 除息前後籌碼變化。",
+      "targetPrice": "88"
+    },
+    {
+      "code": "2891",
+      "name": "中信金",
+      "category": "金融股",
+      "price": 55.3,
+      "change": -1.9,
+      "changePct": -3.32,
+      "fundamental": {
+        "m1Label": "產業定位",
+        "m1Val": "民營銀行金控龍頭",
+        "m2Label": "ETF 納入",
+        "m2Val": "0050/0056/00878/00919",
+        "m3Label": "市場屬性",
+        "m3Val": "存股核心標的"
+      },
+      "chip": {
+        "m1Label": "00919 權重",
+        "m1Val": "13.72% (#2)",
+        "m2Label": "00878 權重",
+        "m2Val": "8.41% (#2)",
+        "m3Label": "0056 權重",
+        "m3Val": "3.91%"
+      },
+      "technical": {
+        "m1Label": "收盤價",
+        "m1Val": "55.30 元",
+        "m2Label": "當日跌點",
+        "m2Val": "-1.90 元",
+        "m3Label": "當日跌幅",
+        "m3Val": "-3.32%"
+      },
+      "note": "三大高股息 ETF 同步重倉的金融股代表。",
+      "targetPrice": "52"
+    }
+  ],
+  "etfs": [
+    {
+      "code": "0050",
+      "name": "元大台灣50",
+      "category": "市值型",
+      "price": 87.05,
+      "priceChangePct": 1.04,
+      "nav": 86.97,
+      "navChangePct": 1.07,
+      "premiumAmt": 0.08,
+      "premiumPct": 0.09,
+      "volume": 146088,
+      "indexName": "臺灣50指數",
+      "scale": "2.38 兆元",
+      "fee": "經理費 0.0714% / 保管費 0.025%",
+      "dividendFreq": "半年配（1、7 月除息）",
+      "dividendSummary": "2026 累計配息 1.60 元（1月 1.00、7月 0.60）",
+      "dividends": [
+        {
+          "date": "2026/07/21",
+          "amount": "0.60 元",
+          "payDate": "2026/08/10"
+        },
+        {
+          "date": "2026/01/22",
+          "amount": "1.00 元",
+          "payDate": "2026/02/11"
+        }
+      ],
+      "holdings": [
+        {
+          "name": "2330 台積電",
+          "weight": 59.92
+        },
+        {
+          "name": "2454 聯發科",
+          "weight": 6.08
+        },
+        {
+          "name": "2317 鴻海",
+          "weight": 3.05
+        },
+        {
+          "name": "2308 台達電",
+          "weight": 2.17
+        },
+        {
+          "name": "3711 日月光投控",
+          "weight": 2
+        }
+      ],
+      "sparkline": [
+        96.9,
+        97.9,
+        97.3,
+        99.2,
+        96.4,
+        91.65,
+        91.3,
+        90.45,
+        91.1,
+        86.15,
+        87.05
+      ],
+      "recentPremiums": [
+        {
+          "date": "2026/12/14",
+          "price": 87.05,
+          "nav": 86.97,
+          "pct": "+0.09%"
+        },
+        {
+          "date": "2026/12/11",
+          "price": 86.15,
+          "nav": 86.05,
+          "pct": "+0.12%"
+        },
+        {
+          "date": "2026/12/10",
+          "price": 91.1,
+          "nav": 90.91,
+          "pct": "+0.21%"
+        },
+        {
+          "date": "2026/12/09",
+          "price": 90.45,
+          "nav": 90.44,
+          "pct": "+0.01%"
+        },
+        {
+          "date": "2026/12/08",
+          "price": 91.3,
+          "nav": 91.23,
+          "pct": "+0.08%"
+        }
+      ]
+    },
+    {
+      "code": "00981A",
+      "name": "主動統一台股增長",
+      "category": "主動型",
+      "price": 19.98,
+      "priceChangePct": 1.68,
+      "nav": 20.04,
+      "navChangePct": 1.16,
+      "premiumAmt": -0.06,
+      "premiumPct": -0.3,
+      "volume": 222101,
+      "indexName": "主動選股（無追蹤指數，持股 50 檔）",
+      "scale": "2,399.1 億元",
+      "fee": "管理費 1.00%",
+      "dividendFreq": "季配（2026/12/16 除息）",
+      "dividendSummary": "近 12 月殖利率 8.36%・受益人數 103.4 萬人",
+      "dividends": [
+        {
+          "date": "2026/12/16",
+          "amount": "季配除息日",
+          "payDate": "依投信公告"
+        }
+      ],
+      "holdings": [
+        {
+          "name": "2330 台積電",
+          "weight": 17.08
+        },
+        {
+          "name": "半導體產業合計",
+          "weight": 43.5
+        },
+        {
+          "name": "與 00881 共同持股（20 檔）",
+          "weight": 70.3
+        }
+      ],
+      "sparkline": [
+        19.65,
+        19.98
+      ],
+      "recentPremiums": [
+        {
+          "date": "2026/12/14",
+          "price": 19.98,
+          "nav": 20.04,
+          "pct": "-0.30%"
+        }
+      ]
+    },
+    {
+      "code": "00919",
+      "name": "群益台灣精選高息",
+      "category": "高股息",
+      "price": 26.5,
+      "priceChangePct": 0.04,
+      "nav": 26.41,
+      "navChangePct": 0.42,
+      "premiumAmt": 0.09,
+      "premiumPct": 0.34,
+      "volume": 188389,
+      "indexName": "特選臺灣上市上櫃精選高息指數",
+      "scale": "大型高股息 ETF（40 檔成分股）",
+      "fee": "經理費 0.30% / 保管費 0.035%",
+      "dividendFreq": "季配（3、6、9、12 月除息）",
+      "dividendSummary": "2026 累計配息 4.13 元（12/16 除息 1.25 元創紀錄）",
+      "dividends": [
+        {
+          "date": "2026/12/16",
+          "amount": "1.25 元",
+          "payDate": "2027/01/13"
+        },
+        {
+          "date": "2026/09",
+          "amount": "1.10 元",
+          "payDate": "已發放"
+        },
+        {
+          "date": "2026/06",
+          "amount": "1.00 元",
+          "payDate": "已發放"
+        },
+        {
+          "date": "2026/03",
+          "amount": "0.78 元",
+          "payDate": "已發放"
+        }
+      ],
+      "holdings": [
+        {
+          "name": "2882 國泰金",
+          "weight": 15.07
+        },
+        {
+          "name": "2891 中信金",
+          "weight": 13.72
+        },
+        {
+          "name": "2881 富邦金",
+          "weight": 12.06
+        },
+        {
+          "name": "2303 聯電",
+          "weight": 9.18
+        },
+        {
+          "name": "2603 長榮",
+          "weight": 6.48
+        }
+      ],
+      "sparkline": [
+        28.05,
+        26.5
+      ],
+      "recentPremiums": [
+        {
+          "date": "2026/12/14",
+          "price": 26.5,
+          "nav": 26.41,
+          "pct": "+0.34%"
+        }
+      ]
+    },
+    {
+      "code": "0056",
+      "name": "元大高股息",
+      "category": "高股息",
+      "price": 44.52,
+      "priceChangePct": -1.07,
+      "nav": 44.37,
+      "navChangePct": -0.94,
+      "premiumAmt": 0.15,
+      "premiumPct": 0.34,
+      "volume": 56619,
+      "indexName": "臺灣高股息指數",
+      "scale": "8,005.31 億元",
+      "fee": "經理費 0.30% / 保管費 0.035%",
+      "dividendFreq": "季配（1、4、7、10 月除息）",
+      "dividendSummary": "2026 全年累計配息 4.936 元（年均價殖利率約 10.4%）",
+      "dividends": [
+        {
+          "date": "2026/10",
+          "amount": "1.72 元",
+          "payDate": "已發放"
+        },
+        {
+          "date": "2026/07",
+          "amount": "1.35 元",
+          "payDate": "已發放"
+        },
+        {
+          "date": "2026/04",
+          "amount": "1.00 元",
+          "payDate": "已發放"
+        },
+        {
+          "date": "2026/01",
+          "amount": "0.866 元",
+          "payDate": "已發放"
+        }
+      ],
+      "holdings": [
+        {
+          "name": "1303 南亞",
+          "weight": 8.11
+        },
+        {
+          "name": "2880 華南金",
+          "weight": 4.62
+        },
+        {
+          "name": "2890 永豐金",
+          "weight": 4.36
+        },
+        {
+          "name": "2357 華碩",
+          "weight": 4.02
+        },
+        {
+          "name": "2886 兆豐金",
+          "weight": 4.02
+        }
+      ],
+      "sparkline": [
+        48.22,
+        44.52
+      ],
+      "recentPremiums": [
+        {
+          "date": "2026/12/14",
+          "price": 44.52,
+          "nav": 44.37,
+          "pct": "+0.34%"
+        }
+      ]
+    },
+    {
+      "code": "00878",
+      "name": "國泰永續高股息",
+      "category": "高股息",
+      "price": 27.47,
+      "priceChangePct": -0.11,
+      "nav": 27.39,
+      "navChangePct": 0.04,
+      "premiumAmt": 0.08,
+      "premiumPct": 0.29,
+      "volume": 48028,
+      "indexName": "MSCI 臺灣 ESG 永續高股息精選 30 指數",
+      "scale": "5,645.7 億元",
+      "fee": "經理費 0.25% / 保管費 0.03%",
+      "dividendFreq": "季配（2、5、8、11 月除息）",
+      "dividendSummary": "2026 全年累計配息 3.34 元（年度殖利率 10.97%）",
+      "dividends": [
+        {
+          "date": "2026/11/17",
+          "amount": "1.25 元",
+          "payDate": "2026/12/11"
+        },
+        {
+          "date": "2026/08/18",
+          "amount": "1.01 元",
+          "payDate": "2026/09/11"
+        },
+        {
+          "date": "2026/05/19",
+          "amount": "0.66 元",
+          "payDate": "2026/06/12"
+        },
+        {
+          "date": "2026/02/26",
+          "amount": "0.42 元",
+          "payDate": "2026/03/23"
+        }
+      ],
+      "holdings": [
+        {
+          "name": "2382 廣達",
+          "weight": 8.55
+        },
+        {
+          "name": "2891 中信金",
+          "weight": 8.41
+        },
+        {
+          "name": "2412 中華電",
+          "weight": 6.7
+        },
+        {
+          "name": "2886 兆豐金",
+          "weight": 5.44
+        },
+        {
+          "name": "2303 聯電",
+          "weight": 4.81
+        }
+      ],
+      "sparkline": [
+        29.84,
+        29.97,
+        29.54,
+        29.77,
+        29.26,
+        28.38,
+        28.5,
+        28.2,
+        28.45,
+        27.5,
+        27.47
+      ],
+      "recentPremiums": [
+        {
+          "date": "2026/12/14",
+          "price": 27.47,
+          "nav": 27.39,
+          "pct": "+0.29%"
+        },
+        {
+          "date": "2026/12/11",
+          "price": 27.5,
+          "nav": 27.38,
+          "pct": "+0.44%"
+        },
+        {
+          "date": "2026/12/10",
+          "price": 28.45,
+          "nav": 28.38,
+          "pct": "+0.25%"
+        },
+        {
+          "date": "2026/12/09",
+          "price": 28.2,
+          "nav": 28.17,
+          "pct": "+0.11%"
+        },
+        {
+          "date": "2026/12/08",
+          "price": 28.5,
+          "nav": 28.45,
+          "pct": "+0.18%"
+        }
+      ]
+    },
+    {
+      "code": "00881",
+      "name": "國泰台灣科技龍頭",
+      "category": "科技型",
+      "price": 37.88,
+      "priceChangePct": 0.93,
+      "nav": 37.94,
+      "navChangePct": 0.96,
+      "premiumAmt": -0.06,
+      "premiumPct": -0.16,
+      "volume": 26922,
+      "indexName": "特選臺灣上市上櫃 FactSet 科技龍頭通訊指數",
+      "scale": "1,175.7 億元",
+      "fee": "總費用率 0.43%（管理費 0.40%）",
+      "dividendFreq": "半年配（2026/12/16 除息）",
+      "dividendSummary": "近 12 月殖利率 19.14%・受益人數 41.8 萬人",
+      "dividends": [
+        {
+          "date": "2026/12/16",
+          "amount": "半年配除息日",
+          "payDate": "依投信公告"
+        }
+      ],
+      "holdings": [
+        {
+          "name": "2330 台積電",
+          "weight": 46
+        },
+        {
+          "name": "半導體產業合計",
+          "weight": 63.4
+        },
+        {
+          "name": "2059 川湖（獨有持股#1）",
+          "weight": 1.4
+        },
+        {
+          "name": "3008 大立光",
+          "weight": 1.26
+        },
+        {
+          "name": "2379 瑞昱",
+          "weight": 1.19
+        }
+      ],
+      "sparkline": [
+        37.53,
+        37.88
+      ],
+      "recentPremiums": [
+        {
+          "date": "2026/12/14",
+          "price": 37.88,
+          "nav": 37.94,
+          "pct": "-0.16%"
+        }
+      ]
+    },
+    {
+      "code": "00679B",
+      "name": "元大美債20年",
+      "category": "債券型",
+      "price": 26.78,
+      "priceChangePct": -0.04,
+      "nav": 26.78,
+      "navChangePct": 0.05,
+      "premiumAmt": 0,
+      "premiumPct": 0.01,
+      "volume": 12351,
+      "indexName": "ICE 美國政府 20+ 年期債券指數",
+      "scale": "長天期美國公債代表 ETF",
+      "fee": "債券型低費率結構",
+      "dividendFreq": "季配",
+      "dividendSummary": "追蹤美國 20 年期以上政府公債，防禦配置核心",
+      "dividends": [
+        {
+          "date": "季配息",
+          "amount": "依公告",
+          "payDate": "2、5、8、11 月除息"
+        }
+      ],
+      "holdings": [
+        {
+          "name": "美國 20 年期以上政府公債",
+          "weight": 100
+        }
+      ],
+      "sparkline": [
+        26.79,
+        26.78
+      ],
+      "recentPremiums": [
+        {
+          "date": "2026/12/14",
+          "price": 26.78,
+          "nav": 26.78,
+          "pct": "+0.01%"
+        }
+      ]
+    },
+    {
+      "code": "006208",
+      "name": "富邦台50",
+      "category": "市值型",
+      "price": 195.95,
+      "priceChangePct": 1.16,
+      "nav": 195.68,
+      "navChangePct": 1.07,
+      "premiumAmt": 0.27,
+      "premiumPct": 0.14,
+      "volume": 8183,
+      "indexName": "臺灣50指數",
+      "scale": "定期定額人氣第四（24.2 萬戶）",
+      "fee": "經理費 0.10%",
+      "dividendFreq": "半年配",
+      "dividendSummary": "追蹤臺灣50指數，與 0050 成分股結構一致",
+      "dividends": [
+        {
+          "date": "半年配息",
+          "amount": "依富邦投信公告",
+          "payDate": "7、11 月除息"
+        }
+      ],
+      "holdings": [
+        {
+          "name": "2330 台積電（臺灣50權重）",
+          "weight": 59.92
+        },
+        {
+          "name": "2454 聯發科",
+          "weight": 6.08
+        },
+        {
+          "name": "2317 鴻海",
+          "weight": 3.05
+        },
+        {
+          "name": "2308 台達電",
+          "weight": 2.17
+        },
+        {
+          "name": "3711 日月光投控",
+          "weight": 2
+        }
+      ],
+      "sparkline": [
+        193.7,
+        195.95
+      ],
+      "recentPremiums": [
+        {
+          "date": "2026/12/14",
+          "price": 195.95,
+          "nav": 195.68,
+          "pct": "+0.14%"
+        }
+      ]
+    }
+  ]
+}
