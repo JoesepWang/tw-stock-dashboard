@@ -3,7 +3,7 @@
   "schedule": {
     "enabled": true,
     "time": "22:00",
-    "lastUpdated": "2026/12/31 07:52",
+    "lastUpdated": "2027/01/01 04:50",
     "dataUrl": "",
     "sourceMode": "自動同步"
   },
@@ -12,21 +12,21 @@
       "id": "taiex",
       "name": "加權指數",
       "code": "TAIEX",
-      "value": 39075.91,
-      "change": 301.47,
-      "changePct": 0.78,
-      "subInfo": "成交金額 4,750.19 億元",
+      "value": 38835.27,
+      "change": -240.64,
+      "changePct": -0.62,
+      "subInfo": "成交金額 5,500.60 億元",
       "badge": "高檔震盪",
       "badgeType": "warn",
       "sparkline": [
-        38437.38,
         39520.69,
         38667.49,
         37271.13,
         38040.02,
         37870.34,
         38774.44,
-        39075.91
+        39075.91,
+        38835.27
       ],
       "sparkLabels": [
         "12/14收",
@@ -107,11 +107,11 @@
   },
   "institutional": {
     "twse": {
-      "label": "2026/12/30 上市集中市場盤後（單位：新台幣億元）",
-      "total": -80.76,
-      "foreign": -164.41,
-      "trust": 19.6,
-      "dealer": 64.05
+      "label": "2026/12/31 上市集中市場盤後（單位：新台幣億元）",
+      "total": -199.35,
+      "foreign": -214.71,
+      "trust": -3.95,
+      "dealer": 19.31
     },
     "tpex": {
       "label": "2026/12/15 上櫃 OTC 市場盤後（單位：新台幣億元）",
@@ -400,12 +400,12 @@
       "code": "0050",
       "name": "元大台灣50",
       "category": "市值型",
-      "price": 91.5,
-      "priceChangePct": 0.77,
-      "nav": 91.66,
-      "navChangePct": 1.01,
-      "premiumAmt": -0.16,
-      "premiumPct": -0.17,
+      "price": 90.9,
+      "priceChangePct": -0.66,
+      "nav": 90.91,
+      "navChangePct": -0.81,
+      "premiumAmt": -0.01,
+      "premiumPct": -0.01,
       "volume": 146088,
       "indexName": "臺灣50指數",
       "scale": "2.38 兆元",
@@ -447,7 +447,6 @@
         }
       ],
       "sparkline": [
-        87.05,
         86.4,
         86.5,
         89.95,
@@ -458,9 +457,16 @@
         89.25,
         88.85,
         90.8,
-        91.5
+        91.5,
+        90.9
       ],
       "recentPremiums": [
+        {
+          "date": "2026/12/31",
+          "price": 90.9,
+          "nav": 90.91,
+          "pct": "-0.01%"
+        },
         {
           "date": "2026/12/30",
           "price": 91.5,
@@ -496,12 +502,6 @@
           "price": 90.45,
           "nav": 90.53,
           "pct": "-0.09%"
-        },
-        {
-          "date": "2026/12/21",
-          "price": 93.15,
-          "nav": 92.95,
-          "pct": "+0.22%"
         }
       ]
     },
@@ -509,12 +509,12 @@
       "code": "00981A",
       "name": "主動統一台股增長",
       "category": "主動型",
-      "price": 20.33,
+      "price": 20.25,
       "priceChangePct": -0.39,
-      "nav": 20.4,
-      "navChangePct": 0.15,
-      "premiumAmt": -0.07,
-      "premiumPct": -0.34,
+      "nav": 20.35,
+      "navChangePct": -0.25,
+      "premiumAmt": -0.1,
+      "premiumPct": -0.49,
       "volume": 222101,
       "indexName": "主動選股（無追蹤指數，持股 50 檔）",
       "scale": "2,399.1 億元",
@@ -543,7 +543,6 @@
         }
       ],
       "sparkline": [
-        19.98,
         20.0,
         20.05,
         21.32,
@@ -554,9 +553,16 @@
         19.5,
         19.37,
         20.41,
-        20.33
+        20.33,
+        20.25
       ],
       "recentPremiums": [
+        {
+          "date": "2026/12/31",
+          "price": 20.25,
+          "nav": 20.35,
+          "pct": "-0.49%"
+        },
         {
           "date": "2026/12/30",
           "price": 20.33,
@@ -592,12 +598,6 @@
           "price": 20.05,
           "nav": 20.17,
           "pct": "-0.59%"
-        },
-        {
-          "date": "2026/12/21",
-          "price": 21.16,
-          "nav": 21.13,
-          "pct": "+0.14%"
         }
       ]
     },
@@ -605,12 +605,12 @@
       "code": "00919",
       "name": "群益台灣精選高息",
       "category": "高股息",
-      "price": 26.37,
-      "priceChangePct": 0.27,
-      "nav": 26.37,
-      "navChangePct": -0.04,
-      "premiumAmt": 0.0,
-      "premiumPct": 0.0,
+      "price": 26.2,
+      "priceChangePct": -0.64,
+      "nav": 26.09,
+      "navChangePct": -1.06,
+      "premiumAmt": 0.11,
+      "premiumPct": 0.42,
       "volume": 188389,
       "indexName": "特選臺灣上市上櫃精選高息指數",
       "scale": "大型高股息 ETF（40 檔成分股）",
@@ -662,7 +662,6 @@
         }
       ],
       "sparkline": [
-        26.5,
         24.89,
         24.82,
         25.57,
@@ -673,9 +672,16 @@
         26.16,
         25.97,
         26.3,
-        26.37
+        26.37,
+        26.2
       ],
       "recentPremiums": [
+        {
+          "date": "2026/12/31",
+          "price": 26.2,
+          "nav": 26.09,
+          "pct": "+0.42%"
+        },
         {
           "date": "2026/12/30",
           "price": 26.37,
@@ -711,12 +717,6 @@
           "price": 26.15,
           "nav": 26.12,
           "pct": "+0.11%"
-        },
-        {
-          "date": "2026/12/21",
-          "price": 26.29,
-          "nav": 26.22,
-          "pct": "+0.27%"
         }
       ]
     },
@@ -724,12 +724,12 @@
       "code": "0056",
       "name": "元大高股息",
       "category": "高股息",
-      "price": 45.76,
-      "priceChangePct": 0.31,
-      "nav": 45.75,
-      "navChangePct": 0.13,
-      "premiumAmt": 0.01,
-      "premiumPct": 0.02,
+      "price": 45.46,
+      "priceChangePct": -0.66,
+      "nav": 45.32,
+      "navChangePct": -0.94,
+      "premiumAmt": 0.14,
+      "premiumPct": 0.31,
       "volume": 56619,
       "indexName": "臺灣高股息指數",
       "scale": "8,005.31 億元",
@@ -781,7 +781,6 @@
         }
       ],
       "sparkline": [
-        44.52,
         44.1,
         44.17,
         45.31,
@@ -792,9 +791,16 @@
         44.76,
         44.66,
         45.62,
-        45.76
+        45.76,
+        45.46
       ],
       "recentPremiums": [
+        {
+          "date": "2026/12/31",
+          "price": 45.46,
+          "nav": 45.32,
+          "pct": "+0.31%"
+        },
         {
           "date": "2026/12/30",
           "price": 45.76,
@@ -830,12 +836,6 @@
           "price": 45.23,
           "nav": 45.09,
           "pct": "+0.31%"
-        },
-        {
-          "date": "2026/12/21",
-          "price": 45.92,
-          "nav": 45.67,
-          "pct": "+0.55%"
         }
       ]
     },
@@ -843,12 +843,12 @@
       "code": "00878",
       "name": "國泰永續高股息",
       "category": "高股息",
-      "price": 28.42,
-      "priceChangePct": 0.53,
-      "nav": 28.34,
-      "navChangePct": 0.32,
-      "premiumAmt": 0.08,
-      "premiumPct": 0.28,
+      "price": 28.35,
+      "priceChangePct": -0.25,
+      "nav": 28.3,
+      "navChangePct": -0.14,
+      "premiumAmt": 0.05,
+      "premiumPct": 0.18,
       "volume": 48028,
       "indexName": "MSCI 臺灣 ESG 永續高股息精選 30 指數",
       "scale": "5,645.7 億元",
@@ -900,7 +900,6 @@
         }
       ],
       "sparkline": [
-        27.47,
         27.29,
         27.23,
         27.73,
@@ -911,9 +910,16 @@
         27.71,
         27.62,
         28.27,
-        28.42
+        28.42,
+        28.35
       ],
       "recentPremiums": [
+        {
+          "date": "2026/12/31",
+          "price": 28.35,
+          "nav": 28.3,
+          "pct": "+0.18%"
+        },
         {
           "date": "2026/12/30",
           "price": 28.42,
@@ -949,12 +955,6 @@
           "price": 27.97,
           "nav": 27.87,
           "pct": "+0.36%"
-        },
-        {
-          "date": "2026/12/21",
-          "price": 28.27,
-          "nav": 28.18,
-          "pct": "+0.32%"
         }
       ]
     },
@@ -962,12 +962,12 @@
       "code": "00881",
       "name": "國泰台灣科技龍頭",
       "category": "科技型",
-      "price": 38.33,
-      "priceChangePct": 0.5,
-      "nav": 38.43,
-      "navChangePct": 0.55,
-      "premiumAmt": -0.1,
-      "premiumPct": -0.26,
+      "price": 38.35,
+      "priceChangePct": 0.05,
+      "nav": 38.35,
+      "navChangePct": -0.21,
+      "premiumAmt": 0.0,
+      "premiumPct": 0.0,
       "volume": 26922,
       "indexName": "特選臺灣上市上櫃 FactSet 科技龍頭通訊指數",
       "scale": "1,175.7 億元",
@@ -1004,7 +1004,6 @@
         }
       ],
       "sparkline": [
-        37.88,
         36.31,
         36.37,
         38.0,
@@ -1015,9 +1014,16 @@
         37.19,
         37.12,
         38.14,
-        38.33
+        38.33,
+        38.35
       ],
       "recentPremiums": [
+        {
+          "date": "2026/12/31",
+          "price": 38.35,
+          "nav": 38.35,
+          "pct": "+0.00%"
+        },
         {
           "date": "2026/12/30",
           "price": 38.33,
@@ -1053,12 +1059,6 @@
           "price": 37.95,
           "nav": 38.01,
           "pct": "-0.16%"
-        },
-        {
-          "date": "2026/12/21",
-          "price": 39.29,
-          "nav": 39.14,
-          "pct": "+0.38%"
         }
       ]
     },
@@ -1066,12 +1066,12 @@
       "code": "00679B",
       "name": "元大美債20年",
       "category": "債券型",
-      "price": 26.07,
-      "priceChangePct": -0.04,
-      "nav": 26.03,
-      "navChangePct": -0.3,
-      "premiumAmt": 0.04,
-      "premiumPct": 0.16,
+      "price": 25.9,
+      "priceChangePct": -0.65,
+      "nav": 25.78,
+      "navChangePct": -1.05,
+      "premiumAmt": 0.12,
+      "premiumPct": 0.47,
       "volume": 12351,
       "indexName": "ICE 美國政府 20+ 年期債券指數",
       "scale": "長天期美國公債代表 ETF",
@@ -1092,7 +1092,6 @@
         }
       ],
       "sparkline": [
-        26.78,
         26.94,
         26.93,
         26.56,
@@ -1103,9 +1102,16 @@
         26.29,
         26.25,
         26.08,
-        26.07
+        26.07,
+        25.9
       ],
       "recentPremiums": [
+        {
+          "date": "2026/12/31",
+          "price": 25.9,
+          "nav": 25.78,
+          "pct": "+0.47%"
+        },
         {
           "date": "2026/12/30",
           "price": 26.07,
@@ -1141,12 +1147,6 @@
           "price": 26.35,
           "nav": 26.37,
           "pct": "-0.09%"
-        },
-        {
-          "date": "2026/12/21",
-          "price": 26.39,
-          "nav": 26.39,
-          "pct": "+0.01%"
         }
       ]
     },
@@ -1154,12 +1154,12 @@
       "code": "006208",
       "name": "富邦台50",
       "category": "市值型",
-      "price": 205.9,
-      "priceChangePct": 0.78,
-      "nav": 206.2,
-      "navChangePct": 1.01,
-      "premiumAmt": -0.3,
-      "premiumPct": -0.15,
+      "price": 204.15,
+      "priceChangePct": -0.85,
+      "nav": 204.51,
+      "navChangePct": -0.82,
+      "premiumAmt": -0.36,
+      "premiumPct": -0.18,
       "volume": 8183,
       "indexName": "臺灣50指數",
       "scale": "定期定額人氣第四（24.2 萬戶）",
@@ -1196,7 +1196,6 @@
         }
       ],
       "sparkline": [
-        193.7,
         195.95,
         194.25,
         202.15,
@@ -1207,9 +1206,16 @@
         200.95,
         199.9,
         204.3,
-        205.9
+        205.9,
+        204.15
       ],
       "recentPremiums": [
+        {
+          "date": "2026/12/31",
+          "price": 204.15,
+          "nav": 204.51,
+          "pct": "-0.18%"
+        },
         {
           "date": "2026/12/30",
           "price": 205.9,
@@ -1245,12 +1251,6 @@
           "price": 203.55,
           "nav": 203.67,
           "pct": "-0.06%"
-        },
-        {
-          "date": "2026/12/21",
-          "price": 209.8,
-          "nav": 209.12,
-          "pct": "+0.33%"
         }
       ]
     }
